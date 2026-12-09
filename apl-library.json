@@ -1,20 +1,20 @@
 {
-  "name": "lib4sbom",
-  "package": "lib4sbom",
-  "version": "1.0.0",
-  "title": "مكتبة lib4sbom — مكتبة lib4sbom للغة APL للغة APL",
-  "description": "مكتبة lib4sbom للغة APL. كلمات عربية للغة APL تلف حزمة lib4sbom.",
-  "entry": "lib4sbom_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lib4sbom"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lib4sbom"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lib4sbom"
+ "name": "lib4sbom",
+ "package": "lib4sbom",
+ "version": "1.0.0",
+ "title": "مكتبة lib4sbom للغة APL",
+ "description": "مكتبة lib4sbom للغة APL. كلمات عربية للغة APL تلف حزمة lib4sbom.",
+ "entry": "lib4sbom_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lib4sbom"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lib4sbom"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lib4sbom"
 }
