@@ -3,7 +3,7 @@
  "package": "lib4sbom",
  "version": "1.0.0",
  "title": "مكتبة lib4sbom للغة APL",
- "description": "مكتبة lib4sbom للغة APL. كلمات عربية للغة APL تلف حزمة lib4sbom.",
+ "description": "توليد قوائم مكوّنات البرمجيات وقراءتها بأسماء عربية: صيغ الإخراج ومعالجة أخطائها.",
  "entry": "lib4sbom_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
